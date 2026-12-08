@@ -1,0 +1,86 @@
+﻿<Window x:Class="Practical_work_7.Window1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Задание 2"
+        Height="520"
+        Width="700"
+        MinHeight="450"
+        MinWidth="600"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Margin="15">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="3*"/>
+            <ColumnDefinition Width="2*"/>
+        </Grid.ColumnDefinitions>
+
+        <ScrollViewer Grid.Column="0" VerticalScrollBarVisibility="Auto">
+            <StackPanel Margin="5">
+                <TextBlock Text="Проверка четырёхзначного числа"
+                           FontSize="21"
+                           FontWeight="Bold"
+                           HorizontalAlignment="Center"
+                           Margin="0,0,0,15"
+                           Background="#FFFFDCF4"
+                           Foreground="#FF9B1E74"/>
+
+                <TextBlock Text="Введите четырёхзначное число:"/>
+                <TextBox x:Name="NumberBox"
+                         Text="1212"
+                         Margin="0,4,0,8"/>
+
+                <Button Content="Проверить"
+                        FontWeight="Bold"
+                        Height="32"
+                        Margin="0,8"
+                        Click="Check_Click"
+                        Background="#FF8FC687"
+                        BorderBrush="#FFDEF4DB"
+                        Foreground="#FF195410"/>
+
+                <TextBlock Text="Условие задачи"
+                           FontSize="18"
+                           FontWeight="Bold"
+                           Margin="0,15,0,10"
+                           Background="#FFFFDCF4"
+                           Foreground="#FF9B1E74"/>
+
+                <TextBlock Text="Верно ли, что в записи этого числа использованы два одинаковых двузначных числа?"
+                           FontSize="14"
+                           TextWrapping="Wrap"
+                           LineHeight="24"
+                           Foreground="#FF9B1E74"
+                           Margin="0,0,0,8"/>
+
+                <TextBlock Text="Например: 1212 — это 12 и 12, значит, верно."
+                           FontSize="13"
+                           TextWrapping="Wrap"
+                           Foreground="#FF3A842F"
+                           Margin="0,0,0,4"/>
+            </StackPanel>
+        </ScrollViewer>
+
+        <Border Grid.Column="1"
+                Margin="15,5,5,5"
+                Padding="10"
+                BorderBrush="#FF9B1E74"
+                BorderThickness="1"
+                Background="#FFFFDCF4">
+            <StackPanel>
+                <TextBlock Text="Результат"
+                           FontSize="15"
+                           FontWeight="Bold"
+                           TextAlignment="Center"
+                           Margin="0,5,0,25"
+                           Foreground="#FF9B1E74"/>
+
+                <TextBlock x:Name="ResultText"
+                           FontSize="15"
+                           TextWrapping="Wrap"
+                           LineHeight="28"
+                           Text="Введите число и нажмите «Проверить»."
+                           Foreground="#FF9B1E74"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

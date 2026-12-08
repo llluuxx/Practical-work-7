@@ -102,10 +102,17 @@
                         FontWeight="Bold"
                         Click="State_Click" Background="#FF8FC687" BorderBrush="#FFDEF4DB" Foreground="#FF195410"/>
 
+                <Button Content="Задание 2: проверка числа"
+                        Height="38"
+                        Margin="0,10"
+                        FontWeight="Bold"
+                        Click="SecondTask_Click"
+                        Background="#FF8FC687"
+                        BorderBrush="#FFDEF4DB"
+                        Foreground="#FF195410"/>
+
             </StackPanel>
         </ScrollViewer>
-
-        <!-- Правая часть: результат -->
         <Border Grid.Column="1"
                 Margin="15,5,5,5"
                 Padding="10"
