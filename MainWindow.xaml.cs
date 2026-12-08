@@ -17,7 +17,7 @@ namespace Practical_work_7
         }
         // Проверяет, что строка является корректным целым числом value — исходная строка; number — результат разбора (out)
         // Возвращает true, если разбор успешен
-        private bool CheckNumber(string value, out int number)
+        private bool CheckNumber(string value, out int number )
         {
             return int.TryParse(value, out number);
         }
