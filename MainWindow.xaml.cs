@@ -231,7 +231,7 @@ namespace Practical_work_7
         public void Reset()
         {
             Name = "Артур";
-            Castle = "Камелот";
+            Castle = "Камелот (Test)";
             Feats = 0;
             Armor = 100;
             Health = 100;
